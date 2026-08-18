@@ -1,0 +1,11 @@
+{
+  "name": "earth-civilization-book",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:book": "node scripts/build-book.mjs"
+  },
+  "dependencies": {
+    "markdown-it": "^14.1.0"
+  }
+}
